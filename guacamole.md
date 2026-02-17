@@ -1,6 +1,6 @@
 # Guacamole
 ## Ingredients
-*avocado
-* lemon
-* salt
+* avocado (spendy)
+* lime (cheap)
+* salt (real cheap)
 ## Instructions
